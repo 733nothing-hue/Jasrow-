@@ -1,0 +1,8 @@
+{
+  "name": "JARSOW: AI Animation Studio",
+  "description": "Ambitious self-hosted AI animation and film-production studio platform for 2D, 3D, and hybrid cinematic production.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
